@@ -14,7 +14,7 @@ import java.util.List;
 public class GlobalExceptionHandler {
 
 
-    //handler resource not found
+
     private Logger logger = LoggerFactory.getLogger(GlobalExceptionHandler.class);
 
     @ExceptionHandler(ResourceNotFoundException.class)
