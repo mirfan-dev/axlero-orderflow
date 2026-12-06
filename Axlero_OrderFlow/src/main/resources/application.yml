@@ -21,8 +21,8 @@ spring:
   mail:
     host: smtp.gmail.com
     port: 587
-    username: ${MAIL_USERNAME}
-    password: ${MAIL_PASSWORD}
+    username: mirfan916152@gmail.com
+    password: xbsn ficl coye cooy
     properties:
       mail:
         smtp:
@@ -47,7 +47,7 @@ spring:
       value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
 
 jwt:
-  secret: ${JWT_SECRET}
+  secret: ${JWT_SECRET:3930940990503934939834034093}
   expiration:
     access: ${JWT_ACCESS_EXPIRATION:900000}
     refresh: ${JWT_REFRESH_EXPIRATION:86400000}
